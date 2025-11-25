@@ -15,8 +15,11 @@ const Form = () => {
           display: "flex",
           flexDirection: "column",
           background: "white",
+          color: "black",
           width: "400px",
           height: "200px",
+          padding: "10px",
+          margin: "60px auto",
         }}
       >
         <h2>Contact Us</h2>

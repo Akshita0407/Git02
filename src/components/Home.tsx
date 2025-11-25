@@ -4,7 +4,6 @@ const Home = () => {
   return (
     <div
       style={{
-        background: "aliceblue",
         textAlign: "center",
         justifyContent: "center",
         display: "flex",
@@ -14,10 +13,11 @@ const Home = () => {
         color: "black",
         fontSize: "20px",
         fontWeight: "bold",
+        padding: "20px",
       }}
     >
       <h1>Home page</h1>
-      <p>Welcome to Home page</p>
+      <h1>Fill this form to contact with us</h1>
       <Form />
     </div>
   );
