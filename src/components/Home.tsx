@@ -1,3 +1,5 @@
+import Form from "./Form";
+
 const Home = () => {
   return (
     <div
@@ -16,6 +18,7 @@ const Home = () => {
     >
       <h1>Home page</h1>
       <p>Welcome to Home page</p>
+      <Form />
     </div>
   );
 };
